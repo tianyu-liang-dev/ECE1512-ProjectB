@@ -1,0 +1,25 @@
+curve,jpeg_setting,rate_definition,metric,ci95_low,ci95_high,valid_resamples,reps,slides
+"VQ codec, levels=1, lambda sweep",baseline,payload,psnr,-43.27390232088578,-31.491791069959998,2000,2000,62
+"VQ codec, levels=1, lambda sweep",optimized,payload,psnr,-37.89932601437658,-22.688130106927595,2000,2000,62
+"VQ codec, levels=1, lambda sweep",subsampled420,payload,psnr,-42.04272373120515,-24.750808733788805,2000,2000,62
+"VQ codec, levels=1, lambda sweep",baseline,payload,ssim,-59.41327158488366,-51.28424415938488,2000,2000,62
+"VQ codec, levels=1, lambda sweep",optimized,payload,ssim,-56.899850983563816,-47.38693178921109,2000,2000,62
+"VQ codec, levels=1, lambda sweep",subsampled420,payload,ssim,-53.488614485358916,-41.60910713715268,2000,2000,62
+"VQ codec, levels=1, lambda sweep",baseline,complete,psnr,-45.667820801890514,-35.40278757506024,2000,2000,62
+"VQ codec, levels=1, lambda sweep",optimized,complete,psnr,-38.615109861247795,-24.42446889426224,2000,2000,62
+"VQ codec, levels=1, lambda sweep",subsampled420,complete,psnr,-42.69050486191639,-26.561543803919637,2000,2000,62
+"VQ codec, levels=1, lambda sweep",baseline,complete,ssim,-60.338580819421026,-52.93664709703726,2000,2000,62
+"VQ codec, levels=1, lambda sweep",optimized,complete,ssim,-56.74075477104017,-47.60100180512651,2000,2000,62
+"VQ codec, levels=1, lambda sweep",subsampled420,complete,ssim,-53.55723690284293,-42.270444533163435,2000,2000,62
+"VQ codec, levels=2, lambda sweep",baseline,payload,psnr,-70.90386247304437,-67.52428512835183,2000,2000,62
+"VQ codec, levels=2, lambda sweep",optimized,payload,psnr,-64.56176012779412,-59.37580260395252,2000,2000,62
+"VQ codec, levels=2, lambda sweep",subsampled420,payload,psnr,-62.82250789841581,-55.89810157955503,2000,2000,62
+"VQ codec, levels=2, lambda sweep",baseline,payload,ssim,-74.22431018423458,-71.15706425494147,2000,2000,62
+"VQ codec, levels=2, lambda sweep",optimized,payload,ssim,-69.12925056754601,-64.92324979519202,2000,2000,62
+"VQ codec, levels=2, lambda sweep",subsampled420,payload,ssim,-61.878760795700636,-56.45745912830699,2000,2000,62
+"VQ codec, levels=2, lambda sweep",baseline,complete,psnr,-71.17787421554085,-68.2699268938831,2000,2000,62
+"VQ codec, levels=2, lambda sweep",optimized,complete,psnr,-63.23271858987392,-58.36529814151322,2000,2000,62
+"VQ codec, levels=2, lambda sweep",subsampled420,complete,psnr,-61.673363658661295,-55.24213269385914,2000,2000,62
+"VQ codec, levels=2, lambda sweep",baseline,complete,ssim,-74.11118643430862,-71.389930934592,2000,2000,62
+"VQ codec, levels=2, lambda sweep",optimized,complete,ssim,-67.57911308900363,-63.581816042775856,2000,2000,62
+"VQ codec, levels=2, lambda sweep",subsampled420,complete,ssim,-60.70960511103122,-55.68873424184954,2000,2000,62

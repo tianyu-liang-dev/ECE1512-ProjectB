@@ -1,0 +1,121 @@
+baseline Q1: 1.5013 bpp file, 0.2806 bpp payload, 21.112 dB, SSIM 0.5669
+baseline Q2: 1.5015 bpp file, 0.2808 bpp payload, 21.115 dB, SSIM 0.5673
+baseline Q3: 1.5215 bpp file, 0.3008 bpp payload, 21.459 dB, SSIM 0.5978
+baseline Q4: 1.5550 bpp file, 0.3343 bpp payload, 22.786 dB, SSIM 0.6456
+baseline Q5: 1.5902 bpp file, 0.3695 bpp payload, 24.145 dB, SSIM 0.6813
+baseline Q6: 1.6250 bpp file, 0.4043 bpp payload, 25.296 dB, SSIM 0.7072
+baseline Q8: 1.6913 bpp file, 0.4706 bpp payload, 26.030 dB, SSIM 0.7432
+baseline Q10: 1.7551 bpp file, 0.5344 bpp payload, 26.789 dB, SSIM 0.7678
+baseline Q12: 1.8161 bpp file, 0.5954 bpp payload, 27.782 dB, SSIM 0.7879
+baseline Q15: 1.9036 bpp file, 0.6829 bpp payload, 28.396 dB, SSIM 0.8085
+baseline Q20: 2.0389 bpp file, 0.8182 bpp payload, 29.476 dB, SSIM 0.8338
+baseline Q25: 2.1662 bpp file, 0.9455 bpp payload, 30.267 dB, SSIM 0.8516
+baseline Q30: 2.2831 bpp file, 1.0624 bpp payload, 30.857 dB, SSIM 0.8643
+baseline Q40: 2.4877 bpp file, 1.2670 bpp payload, 31.748 dB, SSIM 0.8823
+baseline Q50: 2.6785 bpp file, 1.4578 bpp payload, 32.461 dB, SSIM 0.8951
+baseline Q60: 2.8850 bpp file, 1.6643 bpp payload, 33.042 dB, SSIM 0.9061
+baseline Q70: 3.1971 bpp file, 1.9764 bpp payload, 34.116 dB, SSIM 0.9187
+baseline Q80: 3.7223 bpp file, 2.5016 bpp payload, 35.273 dB, SSIM 0.9339
+baseline Q90: 4.9683 bpp file, 3.7476 bpp payload, 37.475 dB, SSIM 0.9558
+baseline Q95: 6.8051 bpp file, 5.5844 bpp payload, 40.149 dB, SSIM 0.9734
+optimized Q1: 0.7241 bpp file, 0.1584 bpp payload, 21.112 dB, SSIM 0.5669
+optimized Q2: 0.7243 bpp file, 0.1587 bpp payload, 21.115 dB, SSIM 0.5673
+optimized Q3: 0.7466 bpp file, 0.1790 bpp payload, 21.459 dB, SSIM 0.5978
+optimized Q4: 0.7856 bpp file, 0.2144 bpp payload, 22.786 dB, SSIM 0.6456
+optimized Q5: 0.8274 bpp file, 0.2527 bpp payload, 24.145 dB, SSIM 0.6813
+optimized Q6: 0.8689 bpp file, 0.2904 bpp payload, 25.296 dB, SSIM 0.7072
+optimized Q8: 0.9470 bpp file, 0.3628 bpp payload, 26.030 dB, SSIM 0.7432
+optimized Q10: 1.0207 bpp file, 0.4316 bpp payload, 26.789 dB, SSIM 0.7678
+optimized Q12: 1.0906 bpp file, 0.4973 bpp payload, 27.782 dB, SSIM 0.7879
+optimized Q15: 1.1898 bpp file, 0.5911 bpp payload, 28.396 dB, SSIM 0.8085
+optimized Q20: 1.3413 bpp file, 0.7357 bpp payload, 29.476 dB, SSIM 0.8338
+optimized Q25: 1.4809 bpp file, 0.8704 bpp payload, 30.267 dB, SSIM 0.8516
+optimized Q30: 1.6091 bpp file, 0.9938 bpp payload, 30.857 dB, SSIM 0.8643
+optimized Q40: 1.8271 bpp file, 1.2055 bpp payload, 31.748 dB, SSIM 0.8823
+optimized Q50: 2.0266 bpp file, 1.3997 bpp payload, 32.461 dB, SSIM 0.8951
+optimized Q60: 2.2400 bpp file, 1.6069 bpp payload, 33.042 dB, SSIM 0.9061
+optimized Q70: 2.5550 bpp file, 1.9147 bpp payload, 34.116 dB, SSIM 0.9187
+optimized Q80: 3.0745 bpp file, 2.4228 bpp payload, 35.273 dB, SSIM 0.9339
+optimized Q90: 4.2632 bpp file, 3.5892 bpp payload, 37.475 dB, SSIM 0.9558
+optimized Q95: 5.9616 bpp file, 5.2710 bpp payload, 40.149 dB, SSIM 0.9734
+subsampled420 Q1: 0.6691 bpp file, 0.1040 bpp payload, 20.936 dB, SSIM 0.5780
+subsampled420 Q2: 0.6694 bpp file, 0.1042 bpp payload, 20.939 dB, SSIM 0.5784
+subsampled420 Q3: 0.6916 bpp file, 0.1245 bpp payload, 21.281 dB, SSIM 0.6100
+subsampled420 Q4: 0.7299 bpp file, 0.1596 bpp payload, 22.569 dB, SSIM 0.6565
+subsampled420 Q5: 0.7678 bpp file, 0.1945 bpp payload, 23.851 dB, SSIM 0.6918
+subsampled420 Q6: 0.8054 bpp file, 0.2288 bpp payload, 24.926 dB, SSIM 0.7156
+subsampled420 Q8: 0.8745 bpp file, 0.2924 bpp payload, 25.538 dB, SSIM 0.7490
+subsampled420 Q10: 0.9388 bpp file, 0.3522 bpp payload, 26.218 dB, SSIM 0.7709
+subsampled420 Q12: 0.9972 bpp file, 0.4068 bpp payload, 27.118 dB, SSIM 0.7896
+subsampled420 Q15: 1.0784 bpp file, 0.4830 bpp payload, 27.626 dB, SSIM 0.8079
+subsampled420 Q20: 1.1990 bpp file, 0.5975 bpp payload, 28.556 dB, SSIM 0.8293
+subsampled420 Q25: 1.3072 bpp file, 0.7009 bpp payload, 29.211 dB, SSIM 0.8442
+subsampled420 Q30: 1.4040 bpp file, 0.7932 bpp payload, 29.699 dB, SSIM 0.8548
+subsampled420 Q40: 1.5674 bpp file, 0.9503 bpp payload, 30.410 dB, SSIM 0.8694
+subsampled420 Q50: 1.7167 bpp file, 1.0948 bpp payload, 30.968 dB, SSIM 0.8797
+subsampled420 Q60: 1.8731 bpp file, 1.2459 bpp payload, 31.407 dB, SSIM 0.8886
+subsampled420 Q70: 2.1086 bpp file, 1.4742 bpp payload, 32.283 dB, SSIM 0.8991
+subsampled420 Q80: 2.4863 bpp file, 1.8406 bpp payload, 33.185 dB, SSIM 0.9126
+subsampled420 Q90: 3.3583 bpp file, 2.6923 bpp payload, 34.888 dB, SSIM 0.9335
+subsampled420 Q95: 4.5307 bpp file, 3.8505 bpp payload, 36.639 dB, SSIM 0.9510
+      setting  quality  bpp_file  bpp_payload      psnr     ssim
+     baseline        1  1.501259     0.280556 21.112299 0.566872
+     baseline        2  1.501503     0.280800 21.115259 0.567275
+     baseline        3  1.521469     0.300766 21.459349 0.597755
+     baseline        4  1.555016     0.334312 22.786117 0.645553
+     baseline        5  1.590172     0.369469 24.145095 0.681326
+     baseline        6  1.624985     0.404282 25.296290 0.707190
+     baseline        8  1.691261     0.470558 26.030101 0.743157
+     baseline       10  1.755135     0.534431 26.788548 0.767841
+     baseline       12  1.816124     0.595421 27.781530 0.787908
+     baseline       15  1.903603     0.682899 28.395634 0.808467
+     baseline       20  2.038872     0.818169 29.476459 0.833813
+     baseline       25  2.166191     0.945488 30.267212 0.851586
+     baseline       30  2.283089     1.062386 30.856754 0.864334
+     baseline       40  2.487724     1.267021 31.747722 0.882316
+     baseline       50  2.678513     1.457809 32.461426 0.895143
+     baseline       60  2.884972     1.664268 33.042053 0.906080
+     baseline       70  3.197105     1.976402 34.115635 0.918717
+     baseline       80  3.722260     2.501556 35.272506 0.933858
+     baseline       90  4.968323     3.747620 37.474900 0.955782
+     baseline       95  6.805145     5.584442 40.149043 0.973351
+    optimized        1  0.724068     0.158432 21.112299 0.566872
+    optimized        2  0.724327     0.158684 21.115259 0.567275
+    optimized        3  0.746567     0.178986 21.459349 0.597755
+    optimized        4  0.785576     0.214371 22.786117 0.645553
+    optimized        5  0.827415     0.252693 24.145095 0.681326
+    optimized        6  0.868919     0.290405 25.296290 0.707190
+    optimized        8  0.946999     0.362762 26.030101 0.743157
+    optimized       10  1.020699     0.431648 26.788548 0.767841
+    optimized       12  1.090622     0.497284 27.781530 0.787908
+    optimized       15  1.189812     0.591148 28.395634 0.808467
+    optimized       20  1.341270     0.735733 29.476459 0.833813
+    optimized       25  1.480949     0.870392 30.267212 0.851586
+    optimized       30  1.609108     0.993774 30.856754 0.864334
+    optimized       40  1.827057     1.205482 31.747722 0.882316
+    optimized       50  2.026604     1.399750 32.461426 0.895143
+    optimized       60  2.239990     1.606895 33.042053 0.906080
+    optimized       70  2.555008     1.914696 34.115635 0.918717
+    optimized       80  3.074493     2.422844 35.272506 0.933858
+    optimized       90  4.263199     3.589249 37.474900 0.955782
+    optimized       95  5.961571     5.270950 40.149043 0.973351
+subsampled420        1  0.669136     0.103973 20.936301 0.578020
+subsampled420        2  0.669365     0.104195 20.939482 0.578419
+subsampled420        3  0.691582     0.124474 21.280880 0.610001
+subsampled420        4  0.729881     0.159576 22.568988 0.656502
+subsampled420        5  0.767754     0.194458 23.851499 0.691787
+subsampled420        6  0.805428     0.228760 24.925881 0.715555
+subsampled420        8  0.874512     0.292442 25.537665 0.748989
+subsampled420       10  0.938782     0.352196 26.218344 0.770854
+subsampled420       12  0.997231     0.406761 27.117771 0.789632
+subsampled420       15  1.078423     0.483017 27.625529 0.807908
+subsampled420       20  1.198967     0.597458 28.555571 0.829275
+subsampled420       25  1.307213     0.700897 29.210879 0.844180
+subsampled420       30  1.403976     0.793167 29.698596 0.854774
+subsampled420       40  1.567368     0.950325 30.409537 0.869416
+subsampled420       50  1.716698     1.094772 30.967933 0.879692
+subsampled420       60  1.873123     1.245895 31.406529 0.888583
+subsampled420       70  2.108574     1.474213 32.282509 0.899124
+subsampled420       80  2.486320     1.840599 33.185478 0.912579
+subsampled420       90  3.358307     2.692291 34.887894 0.933487
+subsampled420       95  4.530716     3.850502 36.638615 0.951029

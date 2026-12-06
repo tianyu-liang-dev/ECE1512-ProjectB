@@ -1,0 +1,8 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080",
+  "training_seconds": 3714.0106634999975,
+  "parameters": 1321315,
+  "best_epoch": 35,
+  "peak_gpu_mib": 2038.18994140625
+}

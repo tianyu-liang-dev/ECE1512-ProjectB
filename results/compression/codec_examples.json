@@ -1,0 +1,59 @@
+{
+  "smoothest": {
+    "image": "000149_BY73.png_crop_491.png",
+    "codec_psnr": 33.902366638183594,
+    "codec_ssim": 0.9495642781257629,
+    "codec_bpp_payload": 0.0721435546875,
+    "codec_bpp_stream": 0.0919189453125,
+    "jpeg_matched_psnr": {
+      "quality": 12,
+      "bpp": 0.3173828125,
+      "psnr": 34.71501541137695,
+      "ssim": 0.8976286053657532
+    },
+    "jpeg420_matched_bits": {
+      "quality": 7,
+      "bpp": 0.0919189453125,
+      "psnr": 30.510234832763672,
+      "ssim": 0.8708416819572449
+    }
+  },
+  "median gradient": {
+    "image": "001497_120_R01.png_crop_310.png",
+    "codec_psnr": 27.43833351135254,
+    "codec_ssim": 0.833547830581665,
+    "codec_bpp_payload": 0.20263671875,
+    "codec_bpp_stream": 0.222412109375,
+    "jpeg_matched_psnr": {
+      "quality": 15,
+      "bpp": 0.76220703125,
+      "psnr": 27.55304527282715,
+      "ssim": 0.7953944802284241
+    },
+    "jpeg420_matched_bits": {
+      "quality": 5,
+      "bpp": 0.2423095703125,
+      "psnr": 23.251211166381836,
+      "ssim": 0.6804673075675964
+    }
+  },
+  "most textured": {
+    "image": "000884_BY63_R02.png_crop_265.png",
+    "codec_psnr": 19.5655517578125,
+    "codec_ssim": 0.7495638728141785,
+    "codec_bpp_payload": 0.4061279296875,
+    "codec_bpp_stream": 0.4259033203125,
+    "jpeg_matched_psnr": {
+      "quality": 8,
+      "bpp": 0.9154052734375,
+      "psnr": 19.75197982788086,
+      "ssim": 0.7650589942932129
+    },
+    "jpeg420_matched_bits": {
+      "quality": 4,
+      "bpp": 0.3907470703125,
+      "psnr": 17.43758773803711,
+      "ssim": 0.6413050293922424
+    }
+  }
+}

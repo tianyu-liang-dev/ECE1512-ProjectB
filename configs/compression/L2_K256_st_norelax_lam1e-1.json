@@ -1,0 +1,9 @@
+{
+ "rate_weight": 0.1,
+ "model": {
+  "levels": 2,
+  "codebook_size": 256,
+  "rate_relaxation": false
+ },
+ "out_dir": "runs/compression/L2_K256_st_norelax_lam1e-1"
+}

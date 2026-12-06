@@ -1,0 +1,8 @@
+{
+ "rate_weight": 0.0,
+ "model": {
+  "levels": 2,
+  "codebook_size": 1024
+ },
+ "out_dir": "runs/compression/L2_K1024_st_lam0"
+}

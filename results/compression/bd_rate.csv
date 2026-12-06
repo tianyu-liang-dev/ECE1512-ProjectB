@@ -1,0 +1,43 @@
+curve,jpeg_setting,rate_definition,metric,bd_rate_percent,psnr_low,psnr_high,codec_points
+"VQ codec, levels=1, lambda sweep",baseline,payload,psnr,-37.90327877455128,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",baseline,payload,ssim,-55.43844938492797,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",baseline,payload,psnr,-69.36902749312752,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",baseline,payload,ssim,-72.67091734921563,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",baseline,complete,psnr,-40.951327012959695,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",baseline,complete,ssim,-56.711026468103555,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",baseline,complete,psnr,-69.8527021055781,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",baseline,complete,ssim,-72.71725070991309,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",baseline,starter,psnr,-43.033261701867445,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",baseline,starter,ssim,-58.43712409867541,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",baseline,starter,psnr,-73.23114132475645,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",baseline,starter,ssim,-75.91274374991465,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",optimized,payload,psnr,-31.161279002941,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",optimized,payload,ssim,-52.352418799327815,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",optimized,payload,psnr,-62.19408517220933,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",optimized,payload,ssim,-67.02962783511761,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",optimized,complete,psnr,-32.29013634569724,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",optimized,complete,ssim,-52.35483383336079,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",optimized,complete,psnr,-61.001985834667735,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",optimized,complete,ssim,-65.57421827732783,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",optimized,starter,psnr,-34.67744679303016,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",optimized,starter,ssim,-54.25462959469576,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",optimized,starter,psnr,-65.37227537065327,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",optimized,starter,ssim,-69.60633926050832,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",subsampled420,payload,psnr,-34.458432802595226,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",subsampled420,payload,ssim,-47.822980282299724,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",subsampled420,payload,psnr,-59.65426570847006,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",subsampled420,payload,ssim,-59.17461017790113,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",subsampled420,complete,psnr,-35.58384233268749,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",subsampled420,complete,ssim,-48.12321736392875,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",subsampled420,complete,psnr,-58.692538611300435,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",subsampled420,complete,ssim,-58.19840582667112,0.6964833759490003,0.8743634467878317,5
+"VQ codec, levels=1, lambda sweep",subsampled420,starter,psnr,-37.855023485279396,24.786225780012643,34.5763806207531,4
+"VQ codec, levels=1, lambda sweep",subsampled420,starter,ssim,-50.191743925868025,0.7939057700373799,0.951267148334968,4
+"VQ codec, levels=2, lambda sweep",subsampled420,starter,psnr,-63.32163499297313,23.53586477676624,29.3997552552199,5
+"VQ codec, levels=2, lambda sweep",subsampled420,starter,ssim,-63.09441912143012,0.6964833759490003,0.8743634467878317,5
+JPEG 4:4:4 + main_s42,baseline,complete,psnr,-28.71643415238505,25.511724381277403,31.844952802367622,8
+JPEG 4:4:4 + main_s43,baseline,complete,psnr,-28.280548030998442,25.463609377139715,31.844952802367622,8
+JPEG 4:4:4 + main_s44,baseline,complete,psnr,-28.446519028364147,25.468816086725536,31.844952802367622,8
+JPEG 4:4:4 + mse_loss,baseline,complete,psnr,-28.897191789069577,25.512538145036263,31.844952802367622,8
+JPEG 4:4:4 + q10_20_30,baseline,complete,psnr,-28.839076063586223,25.55461133313058,31.844952802367622,8
+JPEG 4:4:4 + wide_deep,baseline,complete,psnr,-31.426492824594753,25.715909692841738,31.844952802367622,8

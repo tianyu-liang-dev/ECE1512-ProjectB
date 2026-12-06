@@ -1,0 +1,11 @@
+curve,codec,rate_definition,metric,bd_rate_percent,quality_low,quality_high,codec_points,other_points,other_bpp_same_psnr,codec_bpp,rate_ratio,other_lowest_bpp,other_psnr_at_lowest
+"VQ codec, levels=1, lambda sweep",jpeg2000,complete,psnr,10.861005177398585,24.786225780012643,34.5763806207531,4.0,11.0,,,,,
+"VQ codec, levels=1, lambda sweep",jpeg2000,complete,ssim,-32.371174773420286,0.7939057700373799,0.9453152211638272,4.0,11.0,,,,,
+"VQ codec, levels=2, lambda sweep",jpeg2000,complete,psnr,-28.903055756280637,23.53586477676624,29.3997552552199,5.0,11.0,,,,,
+"VQ codec, levels=2, lambda sweep",jpeg2000,complete,ssim,-48.43523204909705,0.6964833759490003,0.8743634467878317,5.0,11.0,,,,,
+reference codec L2_K256_st_lam1e-2,jpeg2000,complete,psnr,,,,,,0.35822857395365426,0.22855071246926553,0.6380024629158539,0.0510820108016735,20.50426726595399
+"VQ codec, levels=1, lambda sweep",webp,complete,psnr,-8.924101552888342,24.794585123885103,34.5763806207531,4.0,12.0,,,,,
+"VQ codec, levels=1, lambda sweep",webp,complete,ssim,-27.098658450938306,0.7939057700373799,0.951267148334968,4.0,12.0,,,,,
+"VQ codec, levels=2, lambda sweep",webp,complete,psnr,-42.53524260740246,24.794585123885103,29.3997552552199,5.0,12.0,,,,,
+"VQ codec, levels=2, lambda sweep",webp,complete,ssim,-45.519495352070784,0.7046608541179732,0.8743634467878317,5.0,12.0,,,,,
+reference codec L2_K256_st_lam1e-2,webp,complete,psnr,,,,,,0.43360332880268865,0.22855071246926553,0.5270963050499725,0.1787919562480171,24.794585123885103

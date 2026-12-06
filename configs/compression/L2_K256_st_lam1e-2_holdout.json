@@ -1,0 +1,6 @@
+{
+ "rate_weight": 0.01,
+ "model": {"levels": 2, "codebook_size": 256},
+ "exclude_slides_file": "results/slide_holdout.json",
+ "out_dir": "runs/compression/L2_K256_st_lam1e-2_holdout"
+}

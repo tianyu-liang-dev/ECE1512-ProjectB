@@ -1,0 +1,10 @@
+# data and large training artifacts
+data/
+runs/
+*.npy
+!results/**/*.npy
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+.pytest_cache/

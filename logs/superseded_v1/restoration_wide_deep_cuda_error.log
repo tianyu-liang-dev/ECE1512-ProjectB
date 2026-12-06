@@ -1,0 +1,74 @@
+wide_deep: 298,947 parameters, loss=l1, Q=[10, 15, 20, 25, 30], device=cuda
+epoch 1/30 loss=0.02546 val PSNR 28.562 -> 30.371 dB, SSIM 0.8276 -> 0.8706 (267 s)
+epoch 2/30 loss=0.02251 val PSNR 28.562 -> 30.527 dB, SSIM 0.8276 -> 0.8748 (353 s)
+epoch 3/30 loss=0.02182 val PSNR 28.562 -> 30.727 dB, SSIM 0.8276 -> 0.8804 (418 s)
+epoch 4/30 loss=0.02133 val PSNR 28.562 -> 30.824 dB, SSIM 0.8276 -> 0.8801 (556 s)
+epoch 5/30 loss=0.02110 val PSNR 28.562 -> 30.968 dB, SSIM 0.8276 -> 0.8842 (273 s)
+epoch 6/30 loss=0.02100 val PSNR 28.562 -> 30.931 dB, SSIM 0.8276 -> 0.8843 (181 s)
+epoch 7/30 loss=0.02089 val PSNR 28.562 -> 30.983 dB, SSIM 0.8276 -> 0.8843 (182 s)
+Traceback (most recent call last):
+  File "restoration\train.py", line 165, in <module>
+    main()
+  File "restoration\train.py", line 161, in main
+    train_experiment(cfg)
+  File "restoration\train.py", line 123, in train_experiment
+    loss = train_one_batch(model, degraded, clean, loss_fn, optimizer, scaler, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "restoration\train.py", line 60, in train_one_batch
+    scaler.step(optimizer)
+  File "<python>\Lib\site-packages\torch\amp\grad_scaler.py", line 457, in step
+    retval = self._maybe_opt_step(optimizer, optimizer_state, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\site-packages\torch\amp\grad_scaler.py", line 351, in _maybe_opt_step
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\site-packages\torch\amp\grad_scaler.py", line 351, in <genexpr>
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+               ^^^^^^^^
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Unhandled exception caught in c10/util/AbortHandler.h
+00007FFECA4DC28400007FFECA4BAC30 torch_python.dll!THPGenerator_initDefaultGenerator [<unknown file> @ <unknown line number>]
+00007FFF9361218700007FFF93612170 ucrtbase.dll!terminate [<unknown file> @ <unknown line number>]
+00007FFF8D9B1911 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFF8D9B218F <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFF8D9B21E9 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFF8D9B401900007FFF8D9B3F70 VCRUNTIME140_1.dll!_CxxFrameHandler4 [<unknown file> @ <unknown line number>]
+00007FFF9651AB3F00007FFF9651AAA0 ntdll.dll!_chkstk [<unknown file> @ <unknown line number>]
+00007FFF9647698500007FFF96476330 ntdll.dll!RtlWow64GetCurrentMachine [<unknown file> @ <unknown line number>]
+00007FFF963C9F3D00007FFF963C9DB0 ntdll.dll!RtlRaiseException [<unknown file> @ <unknown line number>]
+00007FFF93D2569A00007FFF93D25610 KERNELBASE.dll!RaiseException [<unknown file> @ <unknown line number>]
+00007FFF8D9C526700007FFF8D9C51D0 VCRUNTIME140.dll!CxxThrowException [<unknown file> @ <unknown line number>]
+00007FFF6F876C6E00007FFF6F876C00 c10.dll!c10::detail::torchCheckFail [<unknown file> @ <unknown line number>]
+00007FFF6F7C384F00007FFF6F7C3550 c10_cuda.dll!c10::cuda::c10_cuda_check_implementation [<unknown file> @ <unknown line number>]
+00007FFD79580B0C00007FFD79580A00 torch_cuda.dll!at::cuda::CUDAEvent::record [<unknown file> @ <unknown line number>]
+00007FFD7958E29900007FFD7958D580 torch_cuda.dll!at::cuda::getCachingHostAllocator [<unknown file> @ <unknown line number>]
+00007FFD7958CF5900007FFD7958B800 torch_cuda.dll!at::cuda::flush_icache [<unknown file> @ <unknown line number>]
+00007FFF6F83BC9D00007FFF6F83BAD0 c10.dll!c10::SymBool::operator| [<unknown file> @ <unknown line number>]
+00007FFF6F82F1D200007FFF6F82F160 c10.dll!c10::ConstantSymNodeImpl<bool>::~ConstantSymNodeImpl<bool> [<unknown file> @ <unknown line number>]
+00007FFF6F85F94500007FFF6F85F8D0 c10.dll!c10::TensorImpl::~TensorImpl [<unknown file> @ <unknown line number>]
+00007FFE2BB7773500007FFE2BB75F10 torch_cpu.dll!at::DynamicLibrary::sym [<unknown file> @ <unknown line number>]
+00007FFE2BB1ECA800007FFE2BB1EC20 torch_cpu.dll!at::TensorBase::reset [<unknown file> @ <unknown line number>]
+00007FFECA4EADD500007FFECA4DCCA0 torch_python.dll!initModule [<unknown file> @ <unknown line number>]
+00007FFECA57FA2D00007FFECA54D480 torch_python.dll!THPPointer<THPStorage>::THPPointer<THPStorage> [<unknown file> @ <unknown line number>]
+00007FFECA58951200007FFECA586FC0 torch_python.dll!THPVariable_Wrap [<unknown file> @ <unknown line number>]
+00007FFF6FF222CC00007FFF6FF22054 python312.dll!PyObject_GC_UnTrack [<unknown file> @ <unknown line number>]
+00007FFF6FF21F1800007FFF6FF21868 python312.dll!PyLong_Lshift [<unknown file> @ <unknown line number>]
+00007FFF6FF21F0900007FFF6FF21868 python312.dll!PyLong_Lshift [<unknown file> @ <unknown line number>]
+00007FFF6FF21F0900007FFF6FF21868 python312.dll!PyLong_Lshift [<unknown file> @ <unknown line number>]
+00007FFF6FF4D6E100007FFF6FF4B9BC python312.dll!PyArg_CheckPositional [<unknown file> @ <unknown line number>]
+00007FFF6FF24DA600007FFF6FF24D0C python312.dll!PyDict_SetItem [<unknown file> @ <unknown line number>]
+00007FFF6FEEA41B00007FFF6FEEA3BC python312.dll!PyDict_SetItemString [<unknown file> @ <unknown line number>]
+00007FFF6FEED00200007FFF6FEECDA4 python312.dll!PyModule_AddFunctions [<unknown file> @ <unknown line number>]
+00007FFF6FEECF4800007FFF6FEECDA4 python312.dll!PyModule_AddFunctions [<unknown file> @ <unknown line number>]
+00007FFF6FEF1D9800007FFF6FEF1244 python312.dll!PyUnicode_EncodeUTF32 [<unknown file> @ <unknown line number>]
+00007FFF6FEF953900007FFF6FEF946C python312.dll!Py_FinalizeEx [<unknown file> @ <unknown line number>]
+00007FFF6FEF870500007FFF6FEF86E8 python312.dll!Py_RunMain [<unknown file> @ <unknown line number>]
+00007FFF6FEF86E300007FFF6FEF86B8 python312.dll!Py_Main [<unknown file> @ <unknown line number>]
+00007FF697C51230 <unknown symbol address> python.exe!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFF95B4DDA700007FFF95B4DD90 KERNEL32.DLL!BaseThreadInitThunk [<unknown file> @ <unknown line number>]
+00007FFF96479C5C00007FFF96479C30 ntdll.dll!RtlUserThreadStart [<unknown file> @ <unknown line number>]
+

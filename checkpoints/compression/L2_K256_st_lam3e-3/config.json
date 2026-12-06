@@ -1,0 +1,32 @@
+{
+  "out_dir": "runs/compression/L2_K256_st_lam3e-3",
+  "data_root": "data/data_1um_bicubic",
+  "seed": 1512,
+  "model": {
+    "width": 64,
+    "latent_dim": 16,
+    "levels": 2,
+    "codebook_size": 256,
+    "straight_through": true
+  },
+  "crop_size": 128,
+  "batch_size": 32,
+  "eval_size": 256,
+  "epochs": 40,
+  "lr": 0.0002,
+  "rate_weight": 0.003,
+  "warm_start": true,
+  "warm_start_epochs": 3,
+  "warm_start_vectors": 32768,
+  "temperature_start": 0.12955932319164276,
+  "temperature_end_ratio": 0.2,
+  "train_limit": null,
+  "init_prior": true,
+  "warm_start_dir": "runs/compression/_warmstart",
+  "min_val_psnr": 20.0,
+  "lr_end_ratio": 0.1,
+  "train_images": 12616,
+  "val_images": 1576,
+  "parameters": 1325395,
+  "temperature_end": 0.025911864638328553
+}

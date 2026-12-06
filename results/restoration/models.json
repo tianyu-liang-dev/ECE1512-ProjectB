@@ -1,0 +1,208 @@
+{
+  "main_s42": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/main_s42",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 32,
+      "depth": 5,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "l1",
+      "num_workers": 8,
+      "seed": 42
+    },
+    "selected_epoch": 26,
+    "train_qualities": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "ms_per_image": 1.0925634200496894
+  },
+  "main_s43": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/main_s43",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 32,
+      "depth": 5,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "l1",
+      "num_workers": 8,
+      "seed": 43
+    },
+    "selected_epoch": 30,
+    "train_qualities": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "ms_per_image": 1.0834657677630535
+  },
+  "main_s44": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/main_s44",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 32,
+      "depth": 5,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "l1",
+      "num_workers": 8,
+      "seed": 44
+    },
+    "selected_epoch": 29,
+    "train_qualities": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "ms_per_image": 1.0770267607852146
+  },
+  "mse_loss": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/mse_loss",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 32,
+      "depth": 5,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "mse",
+      "num_workers": 8,
+      "seed": 42
+    },
+    "selected_epoch": 28,
+    "train_qualities": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "ms_per_image": 1.081694352795269
+  },
+  "wide_deep": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/wide_deep",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 64,
+      "depth": 10,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "l1",
+      "num_workers": 8,
+      "seed": 42
+    },
+    "selected_epoch": 27,
+    "train_qualities": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "ms_per_image": 5.420278577092956
+  },
+  "q10_20_30": {
+    "config": {
+      "train_dir": "data/data_1um_bicubic/train",
+      "val_dir": "data/data_1um_bicubic/val",
+      "test_dir": "data/data_1um_bicubic/test",
+      "out_dir": "runs/restoration/q10_20_30",
+      "epochs": 30,
+      "batch_size": 16,
+      "patch_size": 256,
+      "eval_patch_size": 256,
+      "channels": 32,
+      "depth": 5,
+      "qualities": [
+        10,
+        20,
+        30
+      ],
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "loss": "l1",
+      "num_workers": 8,
+      "seed": 42
+    },
+    "selected_epoch": 25,
+    "train_qualities": [
+      10,
+      20,
+      30
+    ],
+    "ms_per_image": 1.1216604378166133
+  }
+}

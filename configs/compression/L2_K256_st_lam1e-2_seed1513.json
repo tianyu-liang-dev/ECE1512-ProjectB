@@ -1,0 +1,9 @@
+{
+ "rate_weight": 0.01,
+ "seed": 1513,
+ "model": {
+  "levels": 2,
+  "codebook_size": 256
+ },
+ "out_dir": "runs/compression/L2_K256_st_lam1e-2_seed1513"
+}

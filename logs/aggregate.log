@@ -1,0 +1,166 @@
+                           run      psnr     ssim      bpp  bpp_estimated  codewords_used  decode_exact
+               L1_K256_st_lam0 34.576381 0.951267 1.352330       2.183754             233          1576
+            L1_K256_st_lam1e-2 27.390113 0.854435 0.415275       0.678102              26          1576
+            L1_K256_st_lam3e-2 24.786226 0.793906 0.298148       0.539289              12          1576
+            L1_K256_st_lam3e-3 29.879599 0.897301 0.596760       0.873880              72          1576
+              L2_K1024_st_lam0 30.431705 0.890908 0.438108       0.693686             545          1576
+           L2_K1024_st_lam1e-2 28.043327 0.836354 0.233272       0.312823             367          1576
+                L2_K16_st_lam0 26.670383 0.807881 0.179208       0.235433              16          1576
+             L2_K16_st_lam1e-2 26.087851 0.788408 0.155488       0.192451              15          1576
+             L2_K256_soft_lam0 23.039906 0.704250 0.193965       0.466665             185          1576
+          L2_K256_soft_lam1e-2 21.500619 0.670733 0.152529       0.385160             149          1576
+L2_K256_soft_lam1e-2_tauend001 23.360584 0.715166 0.145512       0.316201             121          1576
+          L2_K256_soft_lam1e-3 22.015624 0.692933 0.217510       0.431351             200          1576
+               L2_K256_st_lam0 29.331400 0.872727 0.338149       0.599035             175          1576
+            L2_K256_st_lam1e-1 23.535865 0.696483 0.088573       0.145577              57          1576
+            L2_K256_st_lam1e-2 27.632478 0.828016 0.208808       0.269122             135          1576
+   L2_K256_st_lam1e-2_seed1513 27.320542 0.821087 0.206859       0.257968             121          1576
+   L2_K256_st_lam1e-2_seed1514 27.832889 0.830612 0.223680       0.290887             121          1576
+            L2_K256_st_lam1e-3 29.399755 0.874363 0.330418       0.416282             178          1576
+            L2_K256_st_lam3e-2 25.719232 0.774124 0.140963       0.196082              93          1576
+            L2_K256_st_lam3e-3 28.960890 0.862745 0.293745       0.370140             184          1576
+    L2_K256_st_norelax_lam1e-1 29.364791 0.874308 0.335103       0.469539             171          1576
+    L2_K256_st_norelax_lam1e-2 29.339698 0.873060 0.336775       0.473887             175          1576
+                L2_K64_st_lam0 28.190559 0.849956 0.252642       0.467223              51          1576
+             L2_K64_st_lam1e-2 26.902729 0.810918 0.185347       0.225136              47          1576
+                           curve  jpeg_setting rate_definition metric   ci95_low  ci95_high  valid_resamples  reps  slides
+VQ codec, levels=1, lambda sweep      baseline         payload   psnr -43.273902 -31.491791             2000  2000      62
+VQ codec, levels=1, lambda sweep     optimized         payload   psnr -37.899326 -22.688130             2000  2000      62
+VQ codec, levels=1, lambda sweep subsampled420         payload   psnr -42.042724 -24.750809             2000  2000      62
+VQ codec, levels=1, lambda sweep      baseline         payload   ssim -59.413272 -51.284244             2000  2000      62
+VQ codec, levels=1, lambda sweep     optimized         payload   ssim -56.899851 -47.386932             2000  2000      62
+VQ codec, levels=1, lambda sweep subsampled420         payload   ssim -53.488614 -41.609107             2000  2000      62
+VQ codec, levels=1, lambda sweep      baseline        complete   psnr -45.667821 -35.402788             2000  2000      62
+VQ codec, levels=1, lambda sweep     optimized        complete   psnr -38.615110 -24.424469             2000  2000      62
+VQ codec, levels=1, lambda sweep subsampled420        complete   psnr -42.690505 -26.561544             2000  2000      62
+VQ codec, levels=1, lambda sweep      baseline        complete   ssim -60.338581 -52.936647             2000  2000      62
+VQ codec, levels=1, lambda sweep     optimized        complete   ssim -56.740755 -47.601002             2000  2000      62
+VQ codec, levels=1, lambda sweep subsampled420        complete   ssim -53.557237 -42.270445             2000  2000      62
+VQ codec, levels=2, lambda sweep      baseline         payload   psnr -70.903862 -67.524285             2000  2000      62
+VQ codec, levels=2, lambda sweep     optimized         payload   psnr -64.561760 -59.375803             2000  2000      62
+VQ codec, levels=2, lambda sweep subsampled420         payload   psnr -62.822508 -55.898102             2000  2000      62
+VQ codec, levels=2, lambda sweep      baseline         payload   ssim -74.224310 -71.157064             2000  2000      62
+VQ codec, levels=2, lambda sweep     optimized         payload   ssim -69.129251 -64.923250             2000  2000      62
+VQ codec, levels=2, lambda sweep subsampled420         payload   ssim -61.878761 -56.457459             2000  2000      62
+VQ codec, levels=2, lambda sweep      baseline        complete   psnr -71.177874 -68.269927             2000  2000      62
+VQ codec, levels=2, lambda sweep     optimized        complete   psnr -63.232719 -58.365298             2000  2000      62
+VQ codec, levels=2, lambda sweep subsampled420        complete   psnr -61.673364 -55.242133             2000  2000      62
+VQ codec, levels=2, lambda sweep      baseline        complete   ssim -74.111186 -71.389931             2000  2000      62
+VQ codec, levels=2, lambda sweep     optimized        complete   ssim -67.579113 -63.581816             2000  2000      62
+VQ codec, levels=2, lambda sweep subsampled420        complete   ssim -60.709605 -55.688734             2000  2000      62
+                             curve    codec rate_definition metric  bd_rate_percent  quality_low  quality_high  codec_points  other_points  other_bpp_same_psnr  codec_bpp  rate_ratio  other_lowest_bpp  other_psnr_at_lowest
+  VQ codec, levels=1, lambda sweep jpeg2000        complete   psnr        10.861005    24.786226     34.576381           4.0          11.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=1, lambda sweep jpeg2000        complete   ssim       -32.371175     0.793906      0.945315           4.0          11.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=2, lambda sweep jpeg2000        complete   psnr       -28.903056    23.535865     29.399755           5.0          11.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=2, lambda sweep jpeg2000        complete   ssim       -48.435232     0.696483      0.874363           5.0          11.0                  NaN        NaN         NaN               NaN                   NaN
+reference codec L2_K256_st_lam1e-2 jpeg2000        complete   psnr              NaN          NaN           NaN           NaN           NaN             0.358229   0.228551    0.638002          0.051082             20.504267
+  VQ codec, levels=1, lambda sweep     webp        complete   psnr        -8.924102    24.794585     34.576381           4.0          12.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=1, lambda sweep     webp        complete   ssim       -27.098658     0.793906      0.951267           4.0          12.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=2, lambda sweep     webp        complete   psnr       -42.535243    24.794585     29.399755           5.0          12.0                  NaN        NaN         NaN               NaN                   NaN
+  VQ codec, levels=2, lambda sweep     webp        complete   ssim       -45.519495     0.704661      0.874363           5.0          12.0                  NaN        NaN         NaN               NaN                   NaN
+reference codec L2_K256_st_lam1e-2     webp        complete   psnr              NaN          NaN           NaN           NaN           NaN             0.433603   0.228551    0.527096          0.178792             24.794585
+                           curve  jpeg_setting rate_definition metric  bd_rate_percent  psnr_low  psnr_high  codec_points
+VQ codec, levels=1, lambda sweep      baseline         payload   psnr       -37.903279 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep      baseline         payload   ssim       -55.438449  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep      baseline         payload   psnr       -69.369027 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep      baseline         payload   ssim       -72.670917  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep      baseline        complete   psnr       -40.951327 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep      baseline        complete   ssim       -56.711026  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep      baseline        complete   psnr       -69.852702 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep      baseline        complete   ssim       -72.717251  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep      baseline         starter   psnr       -43.033262 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep      baseline         starter   ssim       -58.437124  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep      baseline         starter   psnr       -73.231141 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep      baseline         starter   ssim       -75.912744  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep     optimized         payload   psnr       -31.161279 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep     optimized         payload   ssim       -52.352419  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep     optimized         payload   psnr       -62.194085 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep     optimized         payload   ssim       -67.029628  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep     optimized        complete   psnr       -32.290136 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep     optimized        complete   ssim       -52.354834  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep     optimized        complete   psnr       -61.001986 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep     optimized        complete   ssim       -65.574218  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep     optimized         starter   psnr       -34.677447 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep     optimized         starter   ssim       -54.254630  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep     optimized         starter   psnr       -65.372275 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep     optimized         starter   ssim       -69.606339  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep subsampled420         payload   psnr       -34.458433 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep subsampled420         payload   ssim       -47.822980  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep subsampled420         payload   psnr       -59.654266 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep subsampled420         payload   ssim       -59.174610  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep subsampled420        complete   psnr       -35.583842 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep subsampled420        complete   ssim       -48.123217  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep subsampled420        complete   psnr       -58.692539 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep subsampled420        complete   ssim       -58.198406  0.696483   0.874363             5
+VQ codec, levels=1, lambda sweep subsampled420         starter   psnr       -37.855023 24.786226  34.576381             4
+VQ codec, levels=1, lambda sweep subsampled420         starter   ssim       -50.191744  0.793906   0.951267             4
+VQ codec, levels=2, lambda sweep subsampled420         starter   psnr       -63.321635 23.535865  29.399755             5
+VQ codec, levels=2, lambda sweep subsampled420         starter   ssim       -63.094419  0.696483   0.874363             5
+           JPEG 4:4:4 + main_s42      baseline        complete   psnr       -28.716434 25.511724  31.844953             8
+           JPEG 4:4:4 + main_s43      baseline        complete   psnr       -28.280548 25.463609  31.844953             8
+           JPEG 4:4:4 + main_s44      baseline        complete   psnr       -28.446519 25.468816  31.844953             8
+           JPEG 4:4:4 + mse_loss      baseline        complete   psnr       -28.897192 25.512538  31.844953             8
+          JPEG 4:4:4 + q10_20_30      baseline        complete   psnr       -28.839076 25.554611  31.844953             8
+          JPEG 4:4:4 + wide_deep      baseline        complete   psnr       -31.426493 25.715910  31.844953             8
+                           run      psnr     ssim      bpp  bpp_estimated  codewords_used  decode_exact
+               L1_K256_st_lam0 34.639687 0.943851 1.393204       2.183238             226           256
+            L1_K256_st_lam1e-2 27.853223 0.841909 0.436165       0.696531              22           256
+            L1_K256_st_lam3e-2 25.357269 0.775731 0.319046       0.549616              12           256
+            L1_K256_st_lam3e-3 30.226297 0.887350 0.620003       0.895793              69           256
+              L2_K1024_st_lam0 31.076189 0.882707 0.452248       0.695287             531           256
+           L2_K1024_st_lam1e-2 28.606396 0.826876 0.248352       0.319150             337           256
+                L2_K16_st_lam0 27.355816 0.796674 0.195290       0.237163              16           256
+             L2_K16_st_lam1e-2 26.796292 0.778338 0.172646       0.196940              15           256
+             L2_K256_soft_lam0 23.401721 0.681960 0.222733       0.467993             155           256
+          L2_K256_soft_lam1e-2 22.165355 0.657716 0.171722       0.388486             107           256
+L2_K256_soft_lam1e-2_tauend001 23.558309 0.685228 0.159981       0.319498              86           256
+          L2_K256_soft_lam1e-3 22.491014 0.677501 0.237602       0.433649             167           256
+               L2_K256_st_lam0 29.915725 0.863710 0.354401       0.596625             173           256
+            L2_K256_st_lam1e-1 24.270452 0.685029 0.101997       0.147988              51           256
+            L2_K256_st_lam1e-2 28.203305 0.819037 0.224472       0.276231             134           256
+   L2_K256_st_lam1e-2_seed1513 27.925074 0.812421 0.223602       0.266828             119           256
+   L2_K256_st_lam1e-2_seed1514 28.400081 0.821858 0.240448       0.296369             121           256
+            L2_K256_st_lam1e-3 29.967900 0.865023 0.347832       0.419900             176           256
+            L2_K256_st_lam3e-2 26.459012 0.763933 0.154922       0.200998              89           256
+            L2_K256_st_lam3e-3 29.435389 0.852824 0.309921       0.376444             184           256
+    L2_K256_st_norelax_lam1e-1 29.962634 0.865042 0.352028       0.471743             169           256
+    L2_K256_st_norelax_lam1e-2 29.972710 0.864052 0.354042       0.475985             172           256
+                L2_K64_st_lam0 28.756683 0.839404 0.263535       0.465732              51           256
+             L2_K64_st_lam1e-2 27.558133 0.800561 0.197357       0.230816              47           256
+                           curve  jpeg_setting rate_definition metric  bd_rate_percent  psnr_low  psnr_high  codec_points
+VQ codec, levels=1, lambda sweep      baseline         payload   psnr       -33.143058 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep      baseline         payload   ssim       -50.355303  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep      baseline         payload   psnr       -67.572492 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep      baseline         payload   ssim       -69.729940  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep      baseline        complete   psnr       -57.122164 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep      baseline        complete   ssim       -63.285392  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep      baseline        complete   psnr       -72.006153 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep      baseline        complete   ssim       -72.459826  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep      baseline         starter   psnr       -72.029862 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep      baseline         starter   ssim       -77.160883  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep      baseline         starter   psnr       -89.862388 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep      baseline         starter   ssim       -90.323756  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep     optimized         payload   psnr       -24.667715 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep     optimized         payload   ssim       -45.823010  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep     optimized         payload   psnr       -59.838311 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep     optimized         payload   ssim       -62.809343  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep     optimized        complete   psnr       -36.114656 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep     optimized        complete   ssim       -47.546122  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep     optimized        complete   psnr       -52.534025 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep     optimized        complete   ssim       -53.846324  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep     optimized         starter   psnr       -58.326212 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep     optimized         starter   ssim       -67.369929  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep     optimized         starter   psnr       -82.810807 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep     optimized         starter   ssim       -83.783900  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep subsampled420         payload   psnr       -27.163329 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep subsampled420         payload   ssim       -41.026928  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep subsampled420         payload   psnr       -57.138655 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep subsampled420         payload   ssim       -53.740992  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep subsampled420        complete   psnr       -38.007482 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep subsampled420        complete   ssim       -45.528074  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep subsampled420        complete   psnr       -51.652895 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep subsampled420        complete   ssim       -49.660455  0.685029   0.865023             5
+VQ codec, levels=1, lambda sweep subsampled420         starter   psnr       -59.560943 25.357269  34.639687             4
+VQ codec, levels=1, lambda sweep subsampled420         starter   ssim       -66.114559  0.775731   0.943851             4
+VQ codec, levels=2, lambda sweep subsampled420         starter   psnr       -82.491717 24.270452  29.967900             5
+VQ codec, levels=2, lambda sweep subsampled420         starter   ssim       -82.313194  0.685029   0.865023             5

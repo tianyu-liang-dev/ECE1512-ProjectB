@@ -1,0 +1,24 @@
+{
+  "train_dir": "data/data_1um_bicubic/train",
+  "val_dir": "data/data_1um_bicubic/val",
+  "test_dir": "data/data_1um_bicubic/test",
+  "out_dir": "runs/restoration/main_s43",
+  "epochs": 30,
+  "batch_size": 16,
+  "patch_size": 256,
+  "eval_patch_size": 256,
+  "channels": 32,
+  "depth": 5,
+  "qualities": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "loss": "l1",
+  "num_workers": 8,
+  "seed": 43
+}

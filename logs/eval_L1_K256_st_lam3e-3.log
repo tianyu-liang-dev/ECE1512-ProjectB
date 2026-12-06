@@ -1,0 +1,5 @@
+compression\gpu_data.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\torch\csrc\utils\tensor_numpy.cpp:212.)
+  self.images = torch.from_numpy(np.ascontiguousarray(array)).permute(0, 3, 1, 2).to(storage)
+L1_K256_st_lam3e-3 [crop256] 29.880 dB, SSIM 0.8973, 0.5968 bpp payload (est 0.8739), decode exact 1576/1576, modes {'arithmetic-up': 804, 'arithmetic-left': 591, 'zlib': 181}
+L1_K256_st_lam3e-3 [official64] 30.226 dB, SSIM 0.8874, 0.6200 bpp payload (est 0.8958), decode exact 256/256, modes {'arithmetic-up': 120, 'arithmetic-left': 95, 'zlib': 41}
+L1_K256_st_lam3e-3: evaluation took 422 s

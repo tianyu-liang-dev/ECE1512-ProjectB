@@ -1,0 +1,29 @@
+{
+  "seed": 1512,
+  "slides": [
+    "023.png",
+    "092.png",
+    "097.png",
+    "115.png",
+    "132.png",
+    "145.png",
+    "146.png",
+    "165.png",
+    "167.png",
+    "59.png",
+    "P11.png",
+    "P24.png",
+    "PP27.png"
+  ],
+  "crops_from_held_out_slides": {
+    "train": 2292,
+    "val": 270,
+    "test": 261
+  },
+  "slides_per_split": {
+    "train": 64,
+    "val": 61,
+    "test": 62
+  },
+  "test_slides_also_in_train": 62
+}

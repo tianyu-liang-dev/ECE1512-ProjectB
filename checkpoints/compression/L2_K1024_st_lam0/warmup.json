@@ -1,0 +1,32 @@
+{
+  "warmup_epochs": 3,
+  "warmup_seconds": 152.42172019999998,
+  "training_mse": [
+    0.00756184824950388,
+    0.0013657142479105045,
+    0.0009558732944320849
+  ],
+  "initialization_vectors": 32768,
+  "temperature_start": 0.07096361368894577,
+  "temperature_end": 0.007096361368894577,
+  "prior_init": {
+    "batches": 100,
+    "cross_entropy_bits": 9.586219787597656
+  },
+  "key": "57b1d170cbf6",
+  "key_fields": {
+    "width": 64,
+    "latent_dim": 16,
+    "levels": 2,
+    "codebook_size": 1024,
+    "seed": 1512,
+    "crop_size": 128,
+    "batch_size": 32,
+    "epochs": 3,
+    "vectors": 32768,
+    "init_prior": true,
+    "train_limit": null
+  },
+  "warm_start_seed": 1512,
+  "rejected_attempts": []
+}

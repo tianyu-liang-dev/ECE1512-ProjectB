@@ -1,0 +1,8 @@
+{
+ "rate_weight": 0.01,
+ "model": {
+  "levels": 1,
+  "codebook_size": 256
+ },
+ "out_dir": "runs/compression/L1_K256_st_lam1e-2"
+}

@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080",
+  "training_seconds": 8357.3152667,
+  "parameters": 298947,
+  "best_epoch": 27
+}

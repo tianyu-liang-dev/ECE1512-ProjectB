@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Times New Roman, Times, serif" font-size="11">
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#1f5fa8"/>
+    </marker>
+  </defs>
+  <style>
+    .box{fill:#fff;stroke:#222;stroke-width:1}
+    .shared{fill:#f2f2f2;stroke:#222;stroke-width:1}
+    .train{fill:#eaf1fa;stroke:#1f5fa8;stroke-width:1}
+    .ln{stroke:#222;stroke-width:1;fill:none;marker-end:url(#a)}
+    .tl{stroke:#1f5fa8;stroke-width:1;fill:none;marker-end:url(#b);stroke-dasharray:4 2}
+    .t{text-anchor:middle}
+    .s{font-size:9.5px;fill:#333}
+    .h{font-weight:bold}
+    .bl{fill:#1f5fa8}
+  </style>
+
+  <!-- section labels -->
+  <text x="8" y="16" class="h">Test time (real bitstream)</text>
+  <text x="8" y="168" class="h bl">Training only</text>
+
+  <!-- encoder side -->
+  <rect x="8" y="34" width="54" height="40" class="box"/>
+  <text x="35" y="52" class="t">x</text><text x="35" y="66" class="t s">256×256×3</text>
+  <path d="M62,54 H80" class="ln"/>
+
+  <rect x="80" y="26" width="98" height="56" class="box"/>
+  <text x="129" y="42" class="t">Encoder E</text>
+  <text x="129" y="55" class="t s">2 × (conv4×4/2, res)</text>
+  <text x="129" y="67" class="t s">64→128 ch, 1×1 → 16</text>
+  <path d="M178,54 H196" class="ln"/>
+
+  <rect x="196" y="34" width="62" height="40" class="box"/>
+  <text x="227" y="52" class="t">z</text><text x="227" y="66" class="t s">64×64×16</text>
+  <path d="M258,54 H276" class="ln"/>
+
+  <rect x="276" y="26" width="92" height="56" class="shared"/>
+  <text x="322" y="42" class="t">nearest codeword</text>
+  <text x="322" y="55" class="t s">k = argmin ||z − c<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5">||²</tspan></text>
+  <text x="322" y="67" class="t s">codebook K × 16</text>
+  <path d="M368,54 H386" class="ln"/>
+
+  <rect x="386" y="34" width="70" height="40" class="box"/>
+  <text x="421" y="52" class="t">indices</text><text x="421" y="66" class="t s">64×64 integers</text>
+  <path d="M456,54 H474" class="ln"/>
+
+  <rect x="474" y="26" width="96" height="56" class="box"/>
+  <text x="522" y="42" class="t">arithmetic coder</text>
+  <text x="522" y="55" class="t s">left / upper context</text>
+  <text x="522" y="67" class="t s">(tables fit on train)</text>
+  <path d="M570,54 H588" class="ln"/>
+
+  <rect x="588" y="34" width="124" height="40" class="box"/>
+  <text x="650" y="50" class="t">bitstream</text>
+  <text x="650" y="64" class="t s">header, CRC32, model id</text>
+
+  <!-- decoder side -->
+  <path d="M650,74 V104 H604" class="ln"/>
+  <rect x="502" y="96" width="102" height="40" class="box"/>
+  <text x="553" y="112" class="t">decode indices</text>
+  <text x="553" y="126" class="t s">checked = encoder's</text>
+  <path d="M502,116 H484" class="ln"/>
+
+  <rect x="392" y="96" width="92" height="40" class="shared"/>
+  <text x="438" y="112" class="t">codebook lookup</text>
+  <text x="438" y="126" class="t s">c<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5">, 64×64×16</tspan></text>
+  <path d="M392,116 H374" class="ln"/>
+
+  <rect x="276" y="92" width="98" height="48" class="box"/>
+  <text x="325" y="109" class="t">Decoder D</text>
+  <text x="325" y="122" class="t s">2 × (res, up2, conv3×3)</text>
+  <text x="325" y="133" class="t s">→ RGB, sigmoid</text>
+  <path d="M276,116 H62" class="ln"/>
+
+  <rect x="8" y="96" width="54" height="40" class="box"/>
+  <text x="35" y="114" class="t">x̂</text><text x="35" y="128" class="t s">256×256×3</text>
+
+  <!-- training branch -->
+  <path d="M227,108 V124" stroke="#fff" stroke-width="6"/>
+  <path d="M227,74 V180 H262" class="tl"/>
+  <rect x="262" y="160" width="146" height="64" class="train"/>
+  <text x="335" y="177" class="t bl">soft assignment</text>
+  <text x="335" y="191" class="t s">p<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5"> = softmax(−||z − c<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5">||² / τ)</tspan></tspan></text>
+  <text x="335" y="204" class="t s">straight-through: hard forward,</text>
+  <text x="335" y="216" class="t s">soft-mixture gradient</text>
+
+  <path d="M408,178 H446" class="tl"/>
+  <rect x="446" y="160" width="140" height="36" class="train"/>
+  <text x="516" y="175" class="t bl">soft rate</text>
+  <text x="516" y="189" class="t s">R = Σ p<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5"> (−log<tspan dy="2.5" font-size="7.5">2</tspan><tspan dy="-2.5"> r<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5">) / (B·H·W)</tspan></tspan></tspan></text>
+
+  <path d="M335,160 V140" class="tl"/>
+  <path d="M586,178 H604" class="tl"/>
+  <rect x="604" y="160" width="108" height="64" class="train"/>
+  <text x="658" y="177" class="t bl">loss</text>
+  <text x="658" y="192" class="t s">L = MSE(x, x̂) + λR</text>
+  <text x="658" y="206" class="t s">r = learned prior</text>
+  <text x="658" y="218" class="t s">over K codewords</text>
+</svg>

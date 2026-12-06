@@ -1,0 +1,5 @@
+{
+ "out_dir": "runs/restoration/main_holdout",
+ "seed": 42,
+ "exclude_slides_file": "results/slide_holdout.json"
+}

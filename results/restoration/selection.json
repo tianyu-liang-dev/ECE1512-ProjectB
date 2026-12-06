@@ -1,0 +1,123 @@
+{
+  "rule": "primary configuration fixed in advance (starter architecture, L1, rubric Q set, seed 42); checkpoint epoch chosen on validation PSNR",
+  "selected": "main_s42",
+  "runs": {
+    "main_holdout": {
+      "val_restored_psnr": 30.92202146568123,
+      "val_input_psnr": 28.581900089842254,
+      "val_restored_ssim": 0.883604856125246,
+      "epoch": 28,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "l1",
+      "seed": 42
+    },
+    "main_s42": {
+      "val_restored_psnr": 30.888002308492126,
+      "val_input_psnr": 28.56202978531116,
+      "val_restored_ssim": 0.8829882635077849,
+      "epoch": 26,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "l1",
+      "seed": 42
+    },
+    "main_s43": {
+      "val_restored_psnr": 30.845187840727984,
+      "val_input_psnr": 28.56202978531116,
+      "val_restored_ssim": 0.8820801156426444,
+      "epoch": 30,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "l1",
+      "seed": 43
+    },
+    "main_s44": {
+      "val_restored_psnr": 30.87184149843787,
+      "val_input_psnr": 28.56202978531116,
+      "val_restored_ssim": 0.8829317498328116,
+      "epoch": 29,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "l1",
+      "seed": 44
+    },
+    "mse_loss": {
+      "val_restored_psnr": 30.93194210226766,
+      "val_input_psnr": 28.56202978531116,
+      "val_restored_ssim": 0.8838834741393927,
+      "epoch": 28,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "mse",
+      "seed": 42
+    },
+    "q10_20_30": {
+      "val_restored_psnr": 30.73798564000783,
+      "val_input_psnr": 28.44068479780013,
+      "val_restored_ssim": 0.8806692004808919,
+      "epoch": 25,
+      "qualities": [
+        10,
+        20,
+        30
+      ],
+      "channels": 32,
+      "depth": 5,
+      "loss": "l1",
+      "seed": 42
+    },
+    "wide_deep": {
+      "val_restored_psnr": 31.188932815784124,
+      "val_input_psnr": 28.56202978531116,
+      "val_restored_ssim": 0.88903479164627,
+      "epoch": 27,
+      "qualities": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "channels": 64,
+      "depth": 10,
+      "loss": "l1",
+      "seed": 42
+    }
+  }
+}
