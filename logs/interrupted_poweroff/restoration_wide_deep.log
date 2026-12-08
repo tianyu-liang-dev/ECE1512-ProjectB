@@ -1,6 +1,0 @@
-wide_deep: 298,947 parameters, loss=l1, Q=[10, 15, 20, 25, 30], device=cuda
-epoch 1/30 loss=0.02546 val PSNR 28.562 -> 30.371 dB, SSIM 0.8276 -> 0.8706 (213 s)
-epoch 2/30 loss=0.02251 val PSNR 28.562 -> 30.527 dB, SSIM 0.8276 -> 0.8748 (185 s)
-epoch 3/30 loss=0.02182 val PSNR 28.562 -> 30.727 dB, SSIM 0.8276 -> 0.8804 (224 s)
-epoch 4/30 loss=0.02133 val PSNR 28.562 -> 30.824 dB, SSIM 0.8276 -> 0.8801 (224 s)
-epoch 5/30 loss=0.02110 val PSNR 28.562 -> 30.968 dB, SSIM 0.8276 -> 0.8842 (224 s)

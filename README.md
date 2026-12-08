@@ -3,7 +3,7 @@
 Tianyu Liang, University of Toronto
 
 Report: [`report/ECE1512_ProjectB_Report.pdf`](report/ECE1512_ProjectB_Report.pdf)
-Repository: <https://github.com/tianyu-liang-dev/ECE1512-ProjectB> (to be published)
+Repository: <https://github.com/tianyu-liang-dev/ECE1512-ProjectB>
 
 The project has two parts that use the same pathology image crops:
 
@@ -67,10 +67,10 @@ The numbers in this section are copied by a script from `results/restoration/sum
 | `results/` | The CSV/JSON result files written by the scripts; every number in the report is read from them or derived from them (interpolations, ratios, break-even counts) by the report's build script, or read from a run's `history.csv` |
 | `figures/` | Every figure in the report, plus one supplementary plot (`compression_codebook_usage.png`) |
 | `checkpoints/` | Trained weights and training records (config, warm-up, history) of every Part 1 and Part 2 run |
-| `logs/` | Console logs of every run, including the discarded first grid (`superseded_v1/`) and runs cut by a power failure and restarted (`interrupted_poweroff/`) |
+| `logs/` | Console logs of every final training, evaluation, aggregation, and robustness run |
 | `docs/` | Reproducibility checklist |
 | `tests/` | Unit tests for metrics, quantization, coder round trips, and protocol helpers |
-| `report/` | The report PDF; its numbers are filled in from `results/` by a build script kept with the report source, outside this repository |
+| `report/` | The report (`ECE1512_ProjectB_Report.pdf`); its numbers are generated from `results/` by build scripts kept outside this repository |
 
 ## Setup
 
